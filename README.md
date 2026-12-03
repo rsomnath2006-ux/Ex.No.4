@@ -353,23 +353,6 @@ Both responses collect relevant user requirements. Active prompting helps identi
 | Graph | Simple architecture | Feedback-based architecture |
 | Active | Direct questions | Detailed requirement questions |
 
-## EXPERIMENT FLOWCHART
-
-```mermaid
-flowchart TD
-    A([START]) --> B[Select Smart Irrigation Case Study]
-    B --> C[Define Problem and Requirements]
-    C --> D[Design Seven Prompt Patterns]
-    D --> E[ChatGPT Output]
-    D --> F[Claude Output]
-    E --> G[Compare Responses]
-    F --> G
-    G --> H[Evaluate Reasoning]
-    H --> I[Evaluate Correctness]
-    I --> J[Evaluate Token Usage]
-    J --> K[Analyze Results]
-    K --> L([STOP])
-```
 
 ## EVALUATION USING RUBRICS
 
